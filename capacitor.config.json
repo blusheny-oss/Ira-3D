@@ -1,0 +1,9 @@
+{
+  "appId": "com.ira.rose",
+  "appName": "Для Иры",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#100808"
+  }
+}
